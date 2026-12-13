@@ -1,22 +1,32 @@
-Multi-Branch Sales Data Warehouse
+# Multi-Branch Sales Analysis Using MySQL
 
-Project Description
+## Project Overview
+This project focuses on analyzing retail sales data across multiple branches using MySQL.
 
-This project focuses on managing and analyzing sales data across multiple branches using MySQL.
-
-Tools Used
-
+## Tools Used
 - MySQL
-- SQL Queries
+- MySQL Workbench
 
-Key Features
+## SQL Concepts Used
+- Joins
+- Aggregate Functions
+- GROUP BY
+- Subqueries
+- Views
+- Stored Procedures
+- Triggers
+- Cursors
 
-- Database and table creation
-- Primary and foreign keys
-- Joins and aggregate functions
-- Views and stored procedures
-- Triggers and sales reports
+## Project Objectives
+- Analyze branch-wise sales.
+- Identify top-selling products.
+- Analyze customer purchases.
+- Evaluate employee sales performance.
 
-Objective
+## Project Files
+- SQL Source Code
+- Project Documentation PDF
+- Project Output PDF
 
-To analyze sales performance and generate useful business insights using SQL.
+## Author
+Vanitha D
